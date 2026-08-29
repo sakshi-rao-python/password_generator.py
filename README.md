@@ -1,2 +1,13 @@
-# password_generator.py
-A simple Password Generator made with Python.
+import random
+import string
+
+length = int(input("Enter password length: "))
+
+characters = string.ascii_letters + string.digits + string.punctuation
+
+password = ""
+
+for i in range(length):
+    password += random.choice(characters)
+
+print("Your password is:", password)
